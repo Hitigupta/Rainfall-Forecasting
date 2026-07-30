@@ -1,0 +1,7 @@
+Hybrid TCN-LSTM Validation Confusion Matrix
+[[15688  3571]
+ [ 4190 24434]]
+
+Hybrid TCN-LSTM Test Confusion Matrix
+[[17770  4368]
+ [ 4143 25628]]

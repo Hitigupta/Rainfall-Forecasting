@@ -1,0 +1,7 @@
+TCN 0.1 mm Validation Confusion Matrix
+[[15762  3497]
+ [ 4334 24290]]
+
+TCN 0.1 mm Test Confusion Matrix
+[[17932  4206]
+ [ 4148 25623]]

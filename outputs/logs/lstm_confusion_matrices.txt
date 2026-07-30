@@ -1,0 +1,7 @@
+LSTM Validation Confusion Matrix
+[[15722  3537]
+ [ 4230 24394]]
+
+LSTM Test Confusion Matrix
+[[17585  4553]
+ [ 4006 25765]]

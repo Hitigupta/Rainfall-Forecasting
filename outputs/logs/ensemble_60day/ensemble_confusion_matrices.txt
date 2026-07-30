@@ -1,0 +1,7 @@
+Validation confusion matrix
+[[15390  4090]
+ [ 3159 25574]]
+
+Test confusion matrix
+[[17589  4771]
+ [ 3574 26305]]

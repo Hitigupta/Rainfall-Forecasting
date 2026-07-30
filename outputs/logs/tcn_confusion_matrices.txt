@@ -1,0 +1,7 @@
+TCN Validation Confusion Matrix
+[[15609  3650]
+ [ 3943 24681]]
+
+TCN Test Confusion Matrix
+[[17668  4470]
+ [ 3913 25858]]

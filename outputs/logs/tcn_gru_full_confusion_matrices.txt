@@ -1,0 +1,7 @@
+TCN-GRU Full Validation Confusion Matrix
+[[15494  3765]
+ [ 3838 24786]]
+
+TCN-GRU Full Test Confusion Matrix
+[[17601  4537]
+ [ 3859 25912]]

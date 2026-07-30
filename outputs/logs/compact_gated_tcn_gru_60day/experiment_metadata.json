@@ -1,0 +1,345 @@
+{
+  "model": "Compact Gated TCN-GRU",
+  "window_size": 60,
+  "batch_size": 128,
+  "target": "Rainfall_mm > 0",
+  "train_end_year": 1999,
+  "validation_start_year": 2000,
+  "validation_end_year": 2011,
+  "test_start_year": 2012,
+  "accuracy_threshold": 0.45000000000000023,
+  "f1_threshold": 0.2900000000000001,
+  "feature_count": 66,
+  "feature_columns": [
+    "Lat",
+    "Lon",
+    "doy_sin",
+    "doy_cos",
+    "month_sin",
+    "month_cos",
+    "dow_sin",
+    "dow_cos",
+    "rain_today",
+    "rain_today_flag",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_5",
+    "lag_7",
+    "lag_14",
+    "lag_30",
+    "roll_mean_3",
+    "roll_std_3",
+    "roll_max_3",
+    "roll_sum_3",
+    "roll_mean_7",
+    "roll_std_7",
+    "roll_max_7",
+    "roll_sum_7",
+    "roll_mean_14",
+    "roll_std_14",
+    "roll_max_14",
+    "roll_sum_14",
+    "roll_mean_30",
+    "roll_std_30",
+    "roll_max_30",
+    "roll_sum_30",
+    "rain_frequency_3",
+    "rain_frequency_7",
+    "rain_frequency_14",
+    "rain_frequency_30",
+    "ewm_rain_3",
+    "ewm_rain_7",
+    "ewm_rain_14",
+    "ewm_rain_30",
+    "was_rainy_lag1",
+    "was_rainy_lag2",
+    "was_rainy_lag3",
+    "was_rainy_lag7",
+    "was_rainy_lag14",
+    "rain_change_1",
+    "rain_trend_3",
+    "rain_trend_7",
+    "rain_ratio_7_30",
+    "ARI",
+    "consecutive_rainy_days",
+    "consecutive_dry_days",
+    "days_since_last_rain",
+    "is_monsoon",
+    "station_0",
+    "station_1",
+    "station_10",
+    "station_2",
+    "station_3",
+    "station_4",
+    "station_5",
+    "station_6",
+    "station_7",
+    "station_8",
+    "station_9"
+  ],
+  "binary_columns": [
+    "rain_today_flag",
+    "was_rainy_lag1",
+    "was_rainy_lag2",
+    "was_rainy_lag3",
+    "was_rainy_lag7",
+    "was_rainy_lag14",
+    "is_monsoon",
+    "station_0",
+    "station_1",
+    "station_10",
+    "station_2",
+    "station_3",
+    "station_4",
+    "station_5",
+    "station_6",
+    "station_7",
+    "station_8",
+    "station_9"
+  ],
+  "continuous_columns": [
+    "Lat",
+    "Lon",
+    "doy_sin",
+    "doy_cos",
+    "month_sin",
+    "month_cos",
+    "dow_sin",
+    "dow_cos",
+    "rain_today",
+    "lag_1",
+    "lag_2",
+    "lag_3",
+    "lag_5",
+    "lag_7",
+    "lag_14",
+    "lag_30",
+    "roll_mean_3",
+    "roll_std_3",
+    "roll_max_3",
+    "roll_sum_3",
+    "roll_mean_7",
+    "roll_std_7",
+    "roll_max_7",
+    "roll_sum_7",
+    "roll_mean_14",
+    "roll_std_14",
+    "roll_max_14",
+    "roll_sum_14",
+    "roll_mean_30",
+    "roll_std_30",
+    "roll_max_30",
+    "roll_sum_30",
+    "rain_frequency_3",
+    "rain_frequency_7",
+    "rain_frequency_14",
+    "rain_frequency_30",
+    "ewm_rain_3",
+    "ewm_rain_7",
+    "ewm_rain_14",
+    "ewm_rain_30",
+    "rain_change_1",
+    "rain_trend_3",
+    "rain_trend_7",
+    "rain_ratio_7_30",
+    "ARI",
+    "consecutive_rainy_days",
+    "consecutive_dry_days",
+    "days_since_last_rain"
+  ],
+  "scaler_statistics": {
+    "Lat": {
+      "mean": 27.59090909090909,
+      "standard_deviation": 0.2669850028288802
+    },
+    "Lon": {
+      "mean": 88.47727272727273,
+      "standard_deviation": 0.1981317701609397
+    },
+    "doy_sin": {
+      "mean": -0.00021222338546067476,
+      "standard_deviation": 0.7073558568954468
+    },
+    "doy_cos": {
+      "mean": -0.0008129756897687912,
+      "standard_deviation": 0.7068570852279663
+    },
+    "month_sin": {
+      "mean": -0.0052218870259821415,
+      "standard_deviation": 0.7058975100517273
+    },
+    "month_cos": {
+      "mean": -0.00276003684848547,
+      "standard_deviation": 0.708289384841919
+    },
+    "dow_sin": {
+      "mean": -2.3996696556921604e-12,
+      "standard_deviation": 0.7070945501327515
+    },
+    "dow_cos": {
+      "mean": -4.985946725355461e-05,
+      "standard_deviation": 0.7071189880371094
+    },
+    "rain_today": {
+      "mean": 7.766022682189941,
+      "standard_deviation": 15.610795021057129
+    },
+    "lag_1": {
+      "mean": 7.766022682189941,
+      "standard_deviation": 15.610795021057129
+    },
+    "lag_2": {
+      "mean": 7.766022682189941,
+      "standard_deviation": 15.610795021057129
+    },
+    "lag_3": {
+      "mean": 7.766022682189941,
+      "standard_deviation": 15.610795021057129
+    },
+    "lag_5": {
+      "mean": 7.766022682189941,
+      "standard_deviation": 15.610795021057129
+    },
+    "lag_7": {
+      "mean": 7.766080856323242,
+      "standard_deviation": 15.610772132873535
+    },
+    "lag_14": {
+      "mean": 7.766231536865234,
+      "standard_deviation": 15.610711097717285
+    },
+    "lag_30": {
+      "mean": 7.767031669616699,
+      "standard_deviation": 15.610535621643066
+    },
+    "roll_mean_3": {
+      "mean": 7.766022682189941,
+      "standard_deviation": 12.33016300201416
+    },
+    "roll_std_3": {
+      "mean": 5.967565536499023,
+      "standard_deviation": 10.093770027160645
+    },
+    "roll_max_3": {
+      "mean": 13.99814510345459,
+      "standard_deviation": 22.13994026184082
+    },
+    "roll_sum_3": {
+      "mean": 23.29806900024414,
+      "standard_deviation": 36.9904899597168
+    },
+    "roll_mean_7": {
+      "mean": 7.766022682189941,
+      "standard_deviation": 10.479366302490234
+    },
+    "roll_std_7": {
+      "mean": 7.4460883140563965,
+      "standard_deviation": 10.037374496459961
+    },
+    "roll_max_7": {
+      "mean": 21.216054916381836,
+      "standard_deviation": 28.419198989868164
+    },
+    "roll_sum_7": {
+      "mean": 54.36216354370117,
+      "standard_deviation": 73.3555679321289
+    },
+    "roll_mean_14": {
+      "mean": 7.766095161437988,
+      "standard_deviation": 9.425801277160645
+    },
+    "roll_std_14": {
+      "mean": 8.437666893005371,
+      "standard_deviation": 9.775870323181152
+    },
+    "roll_max_14": {
+      "mean": 28.95630645751953,
+      "standard_deviation": 34.33681869506836
+    },
+    "roll_sum_14": {
+      "mean": 108.72532653808594,
+      "standard_deviation": 131.96121215820312
+    },
+    "roll_mean_30": {
+      "mean": 7.766406536102295,
+      "standard_deviation": 8.633755683898926
+    },
+    "roll_std_30": {
+      "mean": 9.365973472595215,
+      "standard_deviation": 9.34149169921875
+    },
+    "roll_max_30": {
+      "mean": 39.654701232910156,
+      "standard_deviation": 41.42857360839844
+    },
+    "roll_sum_30": {
+      "mean": 232.9921875,
+      "standard_deviation": 259.0126647949219
+    },
+    "rain_frequency_3": {
+      "mean": 0.5161957740783691,
+      "standard_deviation": 0.43971705436706543
+    },
+    "rain_frequency_7": {
+      "mean": 0.5161957740783691,
+      "standard_deviation": 0.40780478715896606
+    },
+    "rain_frequency_14": {
+      "mean": 0.5162196755409241,
+      "standard_deviation": 0.388352632522583
+    },
+    "rain_frequency_30": {
+      "mean": 0.5162930488586426,
+      "standard_deviation": 0.370649129152298
+    },
+    "ewm_rain_3": {
+      "mean": 7.7660231590271,
+      "standard_deviation": 12.098738670349121
+    },
+    "ewm_rain_7": {
+      "mean": 7.766045570373535,
+      "standard_deviation": 10.323266983032227
+    },
+    "ewm_rain_14": {
+      "mean": 7.766144275665283,
+      "standard_deviation": 9.310840606689453
+    },
+    "ewm_rain_30": {
+      "mean": 7.766490936279297,
+      "standard_deviation": 8.412177085876465
+    },
+    "rain_change_1": {
+      "mean": 0.0,
+      "standard_deviation": 15.785923957824707
+    },
+    "rain_trend_3": {
+      "mean": 0.0,
+      "standard_deviation": 18.391740798950195
+    },
+    "rain_trend_7": {
+      "mean": -5.787342888652347e-05,
+      "standard_deviation": 18.84701156616211
+    },
+    "rain_ratio_7_30": {
+      "mean": 0.29336175322532654,
+      "standard_deviation": 0.3001261055469513
+    },
+    "ARI": {
+      "mean": 38.83033752441406,
+      "standard_deviation": 49.59183883666992
+    },
+    "consecutive_rainy_days": {
+      "mean": 9.031782150268555,
+      "standard_deviation": 18.314796447753906
+    },
+    "consecutive_dry_days": {
+      "mean": 6.486186981201172,
+      "standard_deviation": 13.044325828552246
+    },
+    "days_since_last_rain": {
+      "mean": 6.486186981201172,
+      "standard_deviation": 13.044325828552246
+    }
+  }
+}

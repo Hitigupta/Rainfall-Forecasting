@@ -1,0 +1,15 @@
+Validation — threshold 0.5
+[[15502  3978]
+ [ 3379 25354]]
+
+Validation — tuned threshold
+[[15200  4280]
+ [ 3016 25717]]
+
+Test — threshold 0.5
+[[17858  4502]
+ [ 3767 26112]]
+
+Test — tuned threshold
+[[17470  4890]
+ [ 3444 26435]]

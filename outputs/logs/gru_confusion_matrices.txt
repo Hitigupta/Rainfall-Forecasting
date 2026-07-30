@@ -1,0 +1,7 @@
+GRU Validation Confusion Matrix
+[[15587  3672]
+ [ 4384 24240]]
+
+GRU Test Confusion Matrix
+[[17615  4523]
+ [ 4186 25585]]
