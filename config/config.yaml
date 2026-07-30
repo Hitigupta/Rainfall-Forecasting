@@ -1,0 +1,8 @@
+# Main configuration
+paths:
+  raw: "data/raw/"
+  processed: "data/processed/"
+  features: "data/features/"
+  models: "outputs/models/"
+model:
+  target: "rainfall"

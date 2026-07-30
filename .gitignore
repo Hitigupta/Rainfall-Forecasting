@@ -1,0 +1,51 @@
+__pycache__/
+*.pyc
+venv/
+.env
+outputs/
+data/processed/
+data/features/
+data/splits/
+.ipynb_checkpoints/
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.newvenv/
+.venv/
+venv/
+env/
+
+# PyCharm
+.idea/
+
+# Data files - do not upload raw/confidential data
+data/raw/
+data/processed/
+data/features/
+*.csv
+*.xlsx
+*.nc
+
+# Model checkpoints - usually large
+*.pth
+*.pt
+*.h5
+*.pkl
+*.joblib
+
+# Outputs
+outputs/models/
+outputs/logs/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Secrets
+.env
+credentials.json
+token.json
