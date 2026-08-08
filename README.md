@@ -68,40 +68,6 @@ The project workflow includes:
 
 ---
 
-## Train/Validation/Test Split
-
-A chronological split was used because rainfall forecasting is a time-series forecasting task.
-
-| Split | Years |
-|---|---|
-| Training | Up to 1999 |
-| Validation | 2000–2011 |
-| Testing | 2012–2024 |
-
-Random splitting was avoided to prevent future information leakage.
-
----
-
-## Feature Engineering
-
-The following feature groups were created:
-
-| Feature Type | Description |
-|---|---|
-| Temporal features | year, month, day, day_of_year, day_of_week, week_of_year |
-| Cyclical features | doy_sin, doy_cos, month_sin, month_cos, dow_sin, dow_cos |
-| Rainfall lag features | lag_1, lag_2, lag_3, lag_5, lag_7, lag_14, lag_30 |
-| Rolling rainfall statistics | rolling mean, std, max, and sum over 3, 7, 14, and 30 days |
-| Rain occurrence features | rain_today_flag, was_rainy_lag features |
-| Rainfall state features | rain frequency, EWM rainfall, wet/dry streaks, days since last rainfall |
-| Trend features | rain_change, rain_trend, rain_ratio |
-| Seasonal feature | is_monsoon |
-| Station/location features | latitude, longitude, station one-hot encoding |
-
-The improved feature set contains 66 input features.
-
----
-
 ## Sequence Window
 
 The main deep learning experiments use a 60-day input sequence.
